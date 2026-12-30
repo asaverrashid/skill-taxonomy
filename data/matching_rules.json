@@ -1,0 +1,4 @@
+{
+  "strict_aliases": ["C", "R", "Go", "Rust", "Swift", "Excel", "Spark"],
+  "case_sensitive_aliases": ["AI", "ML", "REST", "React"]
+}
